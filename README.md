@@ -65,7 +65,10 @@ npm install
 ### Create a file named .env.local in the project root:
 
 - EXPO_PUBLIC_GROQ_API_KEY=your_groq_api_key
+- EXPO_PUBLIC_SUPABASE_URL
+- EXPO_PUBLIC_SUPABASE_ANON_KEY=
 
 ### 4. Start the Expo development server
 npx expo start
+
 
